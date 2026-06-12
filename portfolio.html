@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Daniel Raj S — Portfolio</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:system-ui,-apple-system,sans-serif;color:#1a1a1a;background:#fff}
+a{color:inherit;text-decoration:none}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:1.25rem 2rem;border-bottom:0.5px solid #e5e5e5;position:sticky;top:0;background:#fff;z-index:10}
+.nav-logo{font-size:18px;font-weight:500;letter-spacing:-0.3px}
+.nav-links{display:flex;gap:1.5rem}
+.nav-links a{font-size:14px;color:#666;transition:color 0.2s}
+.nav-links a:hover{color:#1a1a1a}
+.hero{padding:4rem 2rem 3rem;max-width:700px;margin:0 auto}
+.hero-tag{font-size:13px;color:#666;margin-bottom:0.75rem;display:flex;align-items:center;gap:6px}
+.dot{width:7px;height:7px;border-radius:50%;background:#1D9E75;display:inline-block}
+.hero h1{font-size:36px;font-weight:500;line-height:1.2;letter-spacing:-0.5px;margin-bottom:1rem}
+.hero h1 span{color:#1D9E75}
+.hero p{font-size:16px;color:#555;line-height:1.7;margin-bottom:1.75rem;max-width:560px}
+.hero-btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn-primary{background:#1D9E75;color:#fff;padding:10px 20px;border-radius:8px;font-size:14px;font-weight:500;cursor:pointer;border:none;transition:opacity 0.2s}
+.btn-primary:hover{opacity:0.88}
+.btn-outline{background:transparent;color:#1a1a1a;padding:10px 20px;border-radius:8px;font-size:14px;border:0.5px solid #ccc;cursor:pointer;transition:background 0.2s}
+.btn-outline:hover{background:#f5f5f5}
+.section{padding:2.5rem 2rem;max-width:700px;margin:0 auto}
+.section-label{font-size:12px;font-weight:500;color:#1D9E75;text-transform:uppercase;letter-spacing:1px;margin-bottom:1.25rem}
+.skills-grid{display:flex;flex-wrap:wrap;gap:8px}
+.skill-tag{background:#f5f5f5;border:0.5px solid #e5e5e5;border-radius:8px;padding:6px 14px;font-size:13px;color:#1a1a1a}
+.projects-grid{display:grid;gap:16px}
+.project-card{background:#fff;border:0.5px solid #e5e5e5;border-radius:12px;padding:1.25rem;transition:border-color 0.2s}
+.project-card:hover{border-color:#aaa}
+.project-top{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:0.5rem}
+.project-title{font-size:15px;font-weight:500}
+.project-icon{color:#aaa;font-size:16px}
+.project-desc{font-size:14px;color:#555;line-height:1.6;margin-bottom:0.85rem}
+.project-tags{display:flex;flex-wrap:wrap;gap:6px}
+.tag{background:#E1F5EE;color:#0F6E56;font-size:12px;padding:3px 10px;border-radius:8px}
+.exp-card{background:#fff;border:0.5px solid #e5e5e5;border-radius:12px;padding:1.25rem}
+.exp-top{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:0.5rem}
+.exp-title{font-size:15px;font-weight:500}
+.exp-date{font-size:12px;color:#666;background:#f5f5f5;padding:3px 10px;border-radius:8px}
+.exp-org{font-size:13px;color:#1D9E75;margin-bottom:0.75rem}
+.exp-list{list-style:none;padding:0}
+.exp-list li{font-size:14px;color:#555;line-height:1.6;padding:3px 0;padding-left:14px;position:relative}
+.exp-list li::before{content:"–";position:absolute;left:0;color:#1D9E75}
+.cert-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.cert-card{background:#f5f5f5;border-radius:8px;padding:1rem}
+.cert-name{font-size:14px;font-weight:500;margin-bottom:4px}
+.cert-org{font-size:12px;color:#666}
+.contact-row{display:flex;flex-wrap:wrap;gap:12px}
+.contact-btn{display:flex;align-items:center;gap:8px;padding:10px 18px;border:0.5px solid #e5e5e5;border-radius:8px;font-size:14px;color:#1a1a1a;background:#fff;cursor:pointer;transition:border-color 0.2s}
+.contact-btn:hover{border-color:#1D9E75;color:#1D9E75}
+.divider{border:none;border-top:0.5px solid #e5e5e5;max-width:700px;margin:0 auto}
+.footer{text-align:center;padding:1.5rem;font-size:12px;color:#aaa}
+@media(max-width:600px){
+  .nav-links{gap:1rem}
+  .hero h1{font-size:26px}
+  .cert-grid{grid-template-columns:1fr}
+  .exp-top{flex-direction:column;gap:6px}
+}
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <span class="nav-logo">Daniel Raj S</span>
+  <div class="nav-links">
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#experience">Experience</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<div class="hero">
+  <div class="hero-tag"><span class="dot"></span> Open to internships</div>
+  <h1>Python Developer &<br><span>Full Stack Builder</span></h1>
+  <p>Pre-final year CS student at Thamirabharani Engineering College (CGPA: 8.04). Ex-intern at IIT Ropar. I build automation systems, web apps, and AI-powered tools.</p>
+  <div class="hero-btns">
+    <button class="btn-primary" onclick="document.getElementById('projects').scrollIntoView({behavior:'smooth'})">View Projects</button>
+    <button class="btn-outline" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Contact Me</button>
+  </div>
+</div>
+
+<hr class="divider">
+
+<div class="section" id="skills">
+  <div class="section-label">Skills</div>
+  <div class="skills-grid">
+    <span class="skill-tag">Python</span>
+    <span class="skill-tag">Flask</span>
+    <span class="skill-tag">MongoDB</span>
+    <span class="skill-tag">Express.js</span>
+    <span class="skill-tag">Node.js</span>
+    <span class="skill-tag">REST APIs</span>
+    <span class="skill-tag">NLP</span>
+    <span class="skill-tag">Machine Learning</span>
+    <span class="skill-tag">Data Analytics</span>
+    <span class="skill-tag">Automation</span>
+    <span class="skill-tag">Git & GitHub</span>
+    <span class="skill-tag">SQLite</span>
+    <span class="skill-tag">C</span>
+    <span class="skill-tag">C++</span>
+  </div>
+</div>
+
+<hr class="divider">
+
+<div class="section" id="projects">
+  <div class="section-label">Projects</div>
+  <div class="projects-grid">
+    <div class="project-card">
+      <div class="project-top">
+        <span class="project-title">AI-Powered Attendance Automation</span>
+        <i class="ti ti-external-link project-icon" aria-hidden="true"></i>
+      </div>
+      <p class="project-desc">End-to-end automation system that reads leave emails via Gmail IMAP, classifies attendance using TF-IDF + Logistic Regression, and syncs results to Google Sheets in real-time via cron scheduling.</p>
+      <div class="project-tags">
+        <span class="tag">Python</span>
+        <span class="tag">NLP</span>
+        <span class="tag">Google Sheets API</span>
+        <span class="tag">Gmail IMAP</span>
+        <span class="tag">ML</span>
+      </div>
+    </div>
+    <div class="project-card">
+      <div class="project-top">
+        <span class="project-title">Online Exam System</span>
+        <i class="ti ti-external-link project-icon" aria-hidden="true"></i>
+      </div>
+      <p class="project-desc">Secure full-stack exam platform with user authentication, dynamic question rendering, automated result computation, and responsive UI with real-time validation.</p>
+      <div class="project-tags">
+        <span class="tag">Flask</span>
+        <span class="tag">SQLite</span>
+        <span class="tag">REST APIs</span>
+        <span class="tag">Python</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<hr class="divider">
+
+<div class="section" id="experience">
+  <div class="section-label">Experience</div>
+  <div class="exp-card">
+    <div class="exp-top">
+      <span class="exp-title">MERN Stack Development Intern</span>
+      <span class="exp-date">Dec 2025 – Jan 2026</span>
+    </div>
+    <div class="exp-org">NPTEL · IIT Ropar · Remote</div>
+    <ul class="exp-list">
+      <li>Built and tested full-stack applications using MongoDB, Express.js, React, and Node.js</li>
+      <li>Integrated REST APIs and implemented component-based UI design</li>
+      <li>Gained hands-on exposure to real-world software development workflows</li>
+    </ul>
+  </div>
+</div>
+
+<hr class="divider">
+
+<div class="section">
+  <div class="section-label">Certifications</div>
+  <div class="cert-grid">
+    <div class="cert-card">
+      <div class="cert-name">Data Analytics with Python</div>
+      <div class="cert-org">NPTEL · 2026</div>
+    </div>
+    <div class="cert-card">
+      <div class="cert-name">Joy of Computing Using Python</div>
+      <div class="cert-org">NPTEL · Jun – Sep 2025</div>
+    </div>
+  </div>
+</div>
+
+<hr class="divider">
+
+<div class="section" id="contact">
+  <div class="section-label">Contact</div>
+  <div class="contact-row">
+    <a href="mailto:danielraj.s.006@gmail.com" class="contact-btn"><i class="ti ti-mail" aria-hidden="true"></i> danielraj.s.006@gmail.com</a>
+    <a href="https://linkedin.com/in/daniel-raj-s-ab20682a5" class="contact-btn"><i class="ti ti-brand-linkedin" aria-hidden="true"></i> LinkedIn</a>
+    <a href="https://github.com/djsparrow006" class="contact-btn"><i class="ti ti-brand-github" aria-hidden="true"></i> GitHub</a>
+  </div>
+</div>
+
+<div class="footer">Built with purpose · Daniel Raj S · 2026</div>
+
+</body>
+</html>
